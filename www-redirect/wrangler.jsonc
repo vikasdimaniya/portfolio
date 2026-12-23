@@ -1,0 +1,12 @@
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "www-redirect",
+  "main": "index.js",
+  "compatibility_date": "2026-12-01",
+  "routes": [
+    { "pattern": "www.followuppers.com", "custom_domain": true },
+    { "pattern": "www.kreylo.com", "custom_domain": true },
+    { "pattern": "www.aqlio.com", "custom_domain": true },
+    { "pattern": "www.vikasdimaniya.com", "custom_domain": true }
+  ]
+}

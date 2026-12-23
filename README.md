@@ -1,36 +1,22 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Vikas Dimaniya
 
-## Getting Started
+The website at https://vikasdimaniya.com. It is plain HTML and CSS with no build step and no JavaScript.
 
-First, run the development server:
+- `public/index.html` is the whole page. Its styles are at the top of the file.
+- `www-redirect/` is a small Cloudflare Worker. It sends www addresses to the plain domain for this site, Aqlio, Kreylo and Follow Uppers. Publish it with `npx wrangler deploy` from inside that folder.
+- `public/og.png` is the picture people see when the link is shared.
+- `public/llms.txt` is a short summary for AI search tools.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+After a text change, also update the matching text in the `application/ld+json` line of `index.html` and the date in `sitemap.xml`.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Preview
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+    npx wrangler dev
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Publish
 
-## Learn More
+    npx wrangler deploy
 
-To learn more about Next.js, take a look at the following resources:
+This puts the site on Cloudflare at vikasdimaniya.com. The settings are in `wrangler.jsonc`.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The font is Saira, under the SIL Open Font License (`public/fonts/OFL.txt`).
