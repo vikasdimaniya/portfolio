@@ -4,9 +4,15 @@
   "main": "index.js",
   "compatibility_date": "2026-12-01",
   "routes": [
-    { "pattern": "www.followuppers.com", "custom_domain": true },
-    { "pattern": "www.kreylo.com", "custom_domain": true },
-    { "pattern": "www.aqlio.com", "custom_domain": true },
-    { "pattern": "www.vikasdimaniya.com", "custom_domain": true }
+    // plain http addresses move to https
+    { "pattern": "http://followuppers.com/*", "zone_name": "followuppers.com" },
+    { "pattern": "http://kreylo.com/*", "zone_name": "kreylo.com" },
+    { "pattern": "http://aqlio.com/*", "zone_name": "aqlio.com" },
+    { "pattern": "http://vikasdimaniya.com/*", "zone_name": "vikasdimaniya.com" },
+    // www addresses move to the plain domain
+    { "pattern": "www.followuppers.com/*", "zone_name": "followuppers.com" },
+    { "pattern": "www.kreylo.com/*", "zone_name": "kreylo.com" },
+    { "pattern": "www.aqlio.com/*", "zone_name": "aqlio.com" },
+    { "pattern": "www.vikasdimaniya.com/*", "zone_name": "vikasdimaniya.com" }
   ]
 }

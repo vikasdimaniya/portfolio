@@ -1,4 +1,4 @@
-// Sends www.example.com/page to example.com/page
+// Sends http://example.com/page and www.example.com/page to https://example.com/page
 export default {
   fetch(request) {
     const url = new URL(request.url);

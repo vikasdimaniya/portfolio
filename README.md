@@ -3,7 +3,7 @@
 The website at https://vikasdimaniya.com. It is plain HTML and CSS with no build step and no JavaScript.
 
 - `public/index.html` is the whole page. Its styles are at the top of the file.
-- `www-redirect/` is a small Cloudflare Worker. It sends www addresses to the plain domain for this site, Aqlio, Kreylo and Follow Uppers. Publish it with `npx wrangler deploy` from inside that folder.
+- `www-redirect/` is a small Cloudflare Worker. It sends http and www addresses to the plain https domain for this site, Aqlio, Kreylo and Follow Uppers. Publish it with `npx wrangler deploy` from inside that folder.
 - `public/og.png` is the picture people see when the link is shared.
 - `public/llms.txt` is a short summary for AI search tools.
 

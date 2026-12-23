@@ -28,9 +28,12 @@
 <style>
 @font-face{font-family:Saira;src:url(/fonts/saira-text.woff2) format("woff2");font-weight:400 600;font-display:swap}
 @font-face{font-family:Saira;src:url(/fonts/saira-display.woff2) format("woff2");font-weight:800;font-display:swap}
+/* same size as Saira, so nothing moves while the font loads */
+@font-face{font-family:SairaBackup;src:local("Arial Bold"),local("Arial-BoldMT"),local("Roboto Bold");font-weight:800;size-adjust:100.7%;ascent-override:112.7%;descent-override:43.6%;line-gap-override:0%}
+@font-face{font-family:SairaBackup;src:local("Arial"),local("ArialMT"),local("Roboto");font-weight:400 600;size-adjust:103.8%;ascent-override:109.3%;descent-override:42.3%;line-gap-override:0%}
 *{box-sizing:border-box;margin:0;padding:0}
 html{background:#000;scroll-behavior:smooth;-webkit-text-size-adjust:100%;scrollbar-color:var(--hit) #000}
-body{--pad:clamp(20px,4vw,60px);font:400 1.125rem/1.55 Saira,"Arial Narrow",Arial,sans-serif;color:#bdbdbd;overflow-x:clip}
+body{--pad:clamp(20px,4vw,60px);font:400 1.125rem/1.55 Saira,SairaBackup,Arial,sans-serif;color:#bdbdbd;overflow-x:clip}
 ::selection{background:var(--hit);color:var(--ink)}
 :focus-visible{outline:3px solid var(--hit);outline-offset:4px}
 .bar .btn:focus-visible,.end :focus-visible{outline-color:var(--ink)}

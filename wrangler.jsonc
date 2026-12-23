@@ -4,5 +4,6 @@
   "compatibility_date": "2026-12-01",
   // Plain files, no build step. Cloudflare serves these for free.
   "assets": { "directory": "./public", "not_found_handling": "404-page" },
-  "routes": [{ "pattern": "vikasdimaniya.com", "custom_domain": true }]
+  // The domain's DNS record must stay in place and proxied (orange cloud).
+  "routes": [{ "pattern": "vikasdimaniya.com/*", "zone_name": "vikasdimaniya.com" }]
 }
